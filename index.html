@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mi Lista de Películas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: #141414;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #e50914;
+    }
+
+    #movie-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .tarjeta {
+      background-color: #c5c4c4;
+      border: 2px solid #333333;
+      border-radius: 10px;
+      padding: 20px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .tarjeta.vista {
+      background-color: #1a3a1a;
+      border-color: #4caf50;
+    }
+
+    .tarjeta h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .tarjeta p {
+      font-size: 14px;
+      color: #aaa;
+      margin: 4px 0;
+    }
+
+    .tarjeta button {
+      margin-top: 12px;
+      padding: 8px 14px;
+      background-color: #e50914;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .tarjeta button:disabled {
+      background-color: #4caf50;
+      cursor: default;
+    }
+
+    #mensaje-carga {
+      text-align: center;
+      font-size: 18px;
+      margin-top: 50px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎬 Mi Lista de Películas</h1>
+
+  <p id="mensaje-carga">Cargando películas...</p>
+
+  <div id="movie-container"></div>
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>
